@@ -1,2 +1,3 @@
 # Keep internal marketing plans out of this public repository.
 promotion-plan*.md
+dist/
