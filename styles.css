@@ -73,9 +73,11 @@ section[id]:not(#top){scroll-margin-top:80px}
 .portfolio-image-placeholder::before,.portfolio-image-placeholder::after{content:"";position:absolute;border:1px solid rgba(228,221,205,.12);border-radius:50%;width:70%;aspect-ratio:1;transform:rotate(-24deg) scaleX(1.5);animation:portfolio-orbit-a 13s ease-in-out infinite alternate}
 .portfolio-image-placeholder::after{width:48%;transform:rotate(28deg) scaleX(1.5);border-color:rgba(224,177,82,.18);animation-name:portfolio-orbit-b;animation-duration:16s}
 .portfolio-image-placeholder span{position:relative;z-index:1;padding:8px 12px;border:1px solid rgba(228,221,205,.22);border-radius:999px;background:rgba(29,41,48,.8);color:var(--cream);font-family:var(--font-sub);font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 0 0 0 rgba(224,177,82,.2);animation:portfolio-label-glow 4s ease-in-out infinite}
+.portfolio-link{display:block;height:100%;color:inherit}
 .portfolio-card-copy{padding:18px 20px 20px}
 .portfolio-index{color:var(--gold);font-family:var(--font-sub);font-size:.7rem;font-weight:700;letter-spacing:.16em}
 .portfolio-card-copy h3{margin-top:5px;color:var(--cream);font-size:1rem}
+.portfolio-card-copy p{margin-top:7px;color:var(--muted);font-size:.84rem;line-height:1.45}
 @keyframes portfolio-glow-drift{0%{background-position:0% 35%}100%{background-position:100% 65%}}
 @keyframes portfolio-orbit-a{0%{transform:rotate(-24deg) scaleX(1.5) translate(-2%,0);opacity:.55}100%{transform:rotate(-8deg) scaleX(1.5) translate(3%,2%);opacity:.9}}
 @keyframes portfolio-orbit-b{0%{transform:rotate(28deg) scaleX(1.5) translate(2%,1%);opacity:.55}100%{transform:rotate(46deg) scaleX(1.5) translate(-3%,-2%);opacity:.95}}
